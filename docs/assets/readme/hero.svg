@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#F3FCFC">
+<title id="title">Speech Emotion</title>
+<desc id="description">Seven emotion labels from short audio clips. · PyTorch · Transformers · Wav2Vec2</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#0E303B" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#0E303B"/><stop offset="1" stop-color="#353359"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<path d="M485 275l435 -251M485 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 275l435 -251M525 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 275l435 -251M565 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605 275l435 -251M605 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 275l435 -251M645 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 275l435 -251M685 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 275l435 -251M725 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 275l435 -251M765 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 275l435 -251M805 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 275l435 -251M845 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 275l435 -251M885 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925 275l435 -251M925 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M965 275l435 -251M965 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle opacity=".35" cx="775" cy="138" r="126" stroke="#E6B5F6" fill="none" stroke-width="1"/>
+<circle opacity=".55" cx="775" cy="138" r="112" stroke="#E6B5F6" fill="#0E303B" stroke-width="1"/>
+<circle cx="683" cy="224" r="4" stroke="#E6B5F6" fill="#E6B5F6" stroke-width="1"/>
+<circle cx="649" cy="149" r="4" stroke="#E6B5F6" fill="#E6B5F6" stroke-width="1"/>
+<circle cx="861" cy="46" r="4" stroke="#E6B5F6" fill="#E6B5F6" stroke-width="1"/>
+<path d="M40 45H68" stroke="#E6B5F6" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="52" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#E6B5F6" text-anchor="start">VOICE SPECTRUM</text>
+<text x="40" y="139" font-family="Arial, sans-serif" font-size="65" font-weight="700" fill="#F3FCFC" text-anchor="start">Speech Emotion</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#DFECF1" text-anchor="start">Seven emotion labels from short audio clips.</text>
+<rect x="40" y="207" width="110.60000000000001" height="39" rx="18" fill="#E6B5F6" opacity="0.13"/>
+<text x="95.30000000000001" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#E6B5F6" text-anchor="middle">PyTorch</text>
+<rect x="160.60000000000002" y="207" width="169.60000000000002" height="39" rx="18" fill="#E6B5F6" opacity="0.13"/>
+<text x="245.40000000000003" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#E6B5F6" text-anchor="middle">Transformers</text>
+<rect x="340.20000000000005" y="207" width="122.4" height="39" rx="18" fill="#E6B5F6" opacity="0.13"/>
+<text x="401.40000000000003" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#E6B5F6" text-anchor="middle">Wav2Vec2</text>
+<g transform="translate(650 56) scale(0.99)">
+<g opacity=".17"><path d="M12 84v12" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18 68v44" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 41v98" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 48v84" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 75v30" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 32v116" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 31v118" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 65v50" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 80v20" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 79v22" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 57v66" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 66v48" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 60v60" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 22v136" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 29v122" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 71v38" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 67v46" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 74v32" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 74v32" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 80v20" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 51v78" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138 21v138" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144 37v106" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 84v12" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 50v80" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162 57v66" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 82v16" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 82v16" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 51v78" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M186 30v120" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 52v76" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M198 66v48" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M204 33v114" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 45v90" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 76v28" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222 84v12" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228 61v58" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M234 45v90" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 70v40" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g></g>
+<g transform="translate(646 49) scale(0.99)">
+<path d="M12 84v12" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18 68v44" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 41v98" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 48v84" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 75v30" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 32v116" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 31v118" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 65v50" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 80v20" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 79v22" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 57v66" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 66v48" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 60v60" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 22v136" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 29v122" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 71v38" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 67v46" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 74v32" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 74v32" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 80v20" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 51v78" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138 21v138" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144 37v106" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 84v12" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 50v80" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162 57v66" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 82v16" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 82v16" stroke="#E6B5F6" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 51v78" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M186 30v120" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 52v76" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M198 66v48" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M204 33v114" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 45v90" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 76v28" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222 84v12" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228 61v58" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M234 45v90" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 70v40" stroke="#F3FCFC" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
